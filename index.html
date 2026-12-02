@@ -1,0 +1,604 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Your Name, Web Developer.">
+    <title>Your Name | Web Developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container nav-container">
+
+            <a href="#home" class="brand">
+                YourName<span>.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Open navigation"
+                    aria-expanded="false"
+                    aria-controls="navMenu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <button class="theme-toggle" id="themeToggle"
+                    aria-label="Switch to dark theme"
+                    title="Switch theme">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <a href="#contact" class="header-contact">
+                Let's Talk <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero-section" id="home">
+            <div class="container hero-grid">
+
+                <div class="hero-content reveal">
+
+                    <p class="intro-label">
+                        <span class="availability-dot"></span>
+                        PERSONAL PORTFOLIO
+                    </p>
+
+                    <h1>
+                        Hi, I'm <span>THANUSHA S</span>
+                    </h1>
+
+                    <h2>
+                        Web Developer &amp;
+                        <span id="typingText">Creative Thinker</span>
+                    </h2>
+
+                    <p class="hero-description">
+                        I build modern, responsive and user-friendly websites.
+                        I enjoy working with web technologies, exploring new
+                        ideas and transforming concepts into functional
+                        digital experiences.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#projects" class="button button-primary">
+                            View My Work
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                        <a href="resume.pdf" class="button button-secondary" download>
+                            Download CV
+                            <i class="fa-solid fa-download"></i>
+                        </a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <span>FIND ME ON</span>
+
+                        <a href="https://github.com/Thanusa-S" target="_blank"
+                           rel="noopener noreferrer" aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+
+                        <a href="https://linkedin.com/" target="_blank"
+                           rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+
+                        <a href="mailto:yourmail@example.com"
+                           aria-label="Email">
+                            <i class="fa-regular fa-envelope"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <div class="hero-image-area reveal">
+
+                    <div class="image-frame">
+                        <img src="images/pho.jpeg"
+                             alt="Portrait of Your Name"
+                             onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='flex';">
+
+                        <div class="photo-fallback" id="photoFallback">
+                            <i class="fa-regular fa-user"></i>
+                            <span>Add Your Profile Photo</span>
+                        </div>
+                    </div>
+
+                    <div class="image-caption">
+                        <span>YOUR NAME</span>
+                        <span>WEB DEVELOPER</span>
+                    </div>
+
+                    <div class="image-decoration"></div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-bottom-line"></div>
+        </section>
+
+
+        <!-- PROFILE DETAILS -->
+        <section class="profile-strip">
+            <div class="container profile-strip-grid">
+
+                <div class="profile-item">
+                    <span class="profile-label">LOCATION</span>
+                    <strong>Kanyakumari, Tamil Nadu</strong>
+                </div>
+
+                <div class="profile-item">
+                    <span class="profile-label">EDUCATION</span>
+                    <strong>BE-Electronics and Communication Engineering</strong>
+                </div>
+
+                <div class="profile-item">
+                    <span class="profile-label">SPECIALIZATION</span>
+                    <strong>Web Development</strong>
+                </div>
+
+                <div class="profile-item">
+                    <span class="profile-label">EMAIL</span>
+                    <strong>thanus2005s@gmail.com</strong>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="section about-section" id="about">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-number"> ABOUT</span>
+                    <h2>Getting to know <span>me.</span></h2>
+                </div>
+
+                <div class="about-grid">
+
+                    <div class="about-main reveal">
+                        <h3>
+                            A little introduction
+                            about myself.
+                        </h3>
+
+                        <p>
+                            I am an aspiring web developer with an interest
+                            in designing and developing websites. I enjoy
+                            learning how websites work, building practical
+                            projects and improving my technical skills.
+                        </p>
+
+                        <p>
+                            My development journey has given me the opportunity
+                            to work with frontend technologies and Python-based
+                            backend development. I like creating websites that
+                            combine useful functionality with a clean user
+                            experience.
+                        </p>
+
+                        <p>
+                            I believe in continuous learning, attention to
+                            detail and growing through hands-on experience.
+                        </p>
+
+                        <a href="#contact" class="inline-link">
+                            Get in touch
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+
+                    <div class="about-information reveal">
+
+                        <div class="information-row">
+                            <span>Full Name</span>
+                            <strong>Thanusha S</strong>
+                        </div>
+
+                        <div class="information-row">
+                            <span>Profession</span>
+                            <strong>Web Developer</strong>
+                        </div>
+
+                        <div class="information-row">
+                            <span>Email</span>
+                            <strong>thanus2005s@gmail.com</strong>
+                        </div>
+
+                        <div class="information-row">
+                            <span>Location</span>
+                            <strong>Kanyakumari, Tamil Nadu</strong>
+                        </div>
+
+                        <div class="information-row">
+                            <span>Languages</span>
+                            <strong>Tamil , English</strong>
+                        </div>
+
+                        <div class="information-row">
+                            <span>Interests</span>
+                            <strong>Development, Design, Learning</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SKILLS SECTION -->
+        <section class="section skills-section" id="skills">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-number">02 / EXPERTISE</span>
+                    <h2>Skills &amp; <span>technologies.</span></h2>
+                    <p>
+                        Technologies and tools I have explored through
+                        learning and practical development projects.
+                    </p>
+                </div>
+
+
+                <div class="skills-layout">
+
+                    <div class="skill-category reveal">
+                        <h3>Frontend Development</h3>
+                        <p>Building the structure and appearance of websites.</p>
+
+                        <div class="skill-list">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Bootstrap</span>
+                            <span>Responsive Design</span>
+                        </div>
+                    </div>
+
+
+                    <div class="skill-category reveal">
+                        <h3>Backend Development</h3>
+                        <p>Creating application logic and managing website data.</p>
+
+                        <div class="skill-list">
+                            <span>Python</span>
+                            <span>Django</span>
+                            <span>Database</span>
+                            <span>CRUD Operations</span>
+                        </div>
+                    </div>
+
+
+                    <div class="skill-category reveal">
+                        <h3>Tools &amp; Workflow</h3>
+                        <p>Tools that support my development process.</p>
+
+                        <div class="skill-list">
+                            <span>VS Code</span>
+                            <span>Git</span>
+                            <span>GitHub</span>
+                            <span>Browser Developer Tools</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
+        <section class="section projects-section" id="projects">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-number"> SELECTED WORK</span>
+                    <h2>Projects &amp; <span>experience.</span></h2>
+                    <p>
+                        A selection of practical website projects
+                        developed as part of my learning journey.
+                    </p>
+                </div>
+
+
+                <div class="projects-list">
+
+                    <!-- PROJECT 1 -->
+                    <article class="project-row reveal">
+
+                        <div class="project-image project-image-one">
+                            <img src="images/happy-sips.jpg"
+                                 alt="HAPPY SIPS website preview"
+                                 onerror="this.style.display='none'; this.parentElement.classList.add('image-placeholder');">
+
+                            <span class="placeholder-text">HAPPY SIPS</span>
+                        </div>
+
+                        <div class="project-content">
+                            <span class="project-category">01 / E-COMMERCE WEBSITE</span>
+
+                            <h3>HAPPY SIPS</h3>
+
+                            <p>
+                                A fresh juice and smoothie store website
+                                concept featuring product browsing,
+                                shopping cart functionality and an
+                                online ordering experience.
+                            </p>
+
+                            <div class="project-technologies">
+                                <span>Python</span>
+                                <span>Django</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                            <a href="#" class="project-link">
+                                Project Details
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 2 -->
+                    <article class="project-row reverse reveal">
+
+                        <div class="project-image project-image-two">
+                            <img src="images/melt-munch.jpg"
+                                 alt="MELT & MUNCH website preview"
+                                 onerror="this.style.display='none'; this.parentElement.classList.add('image-placeholder');">
+
+                            <span class="placeholder-text">MELT &amp; MUNCH</span>
+                        </div>
+
+                        <div class="project-content">
+                            <span class="project-category">02 / ONLINE STORE</span>
+
+                            <h3>MELT &amp; MUNCH</h3>
+
+                            <p>
+                                An ice cream store website concept designed
+                                to provide product management, shopping cart
+                                and customer ordering features through a
+                                colourful online shopping experience.
+                            </p>
+
+                            <div class="project-technologies">
+                                <span>Python</span>
+                                <span>Django</span>
+                                <span>JavaScript</span>
+                                <span>Bootstrap</span>
+                            </div>
+
+                            <a href="#" class="project-link">
+                                Project Details
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 3 -->
+                    <article class="project-row reveal">
+
+                        <div class="project-image project-image-three">
+                            <img src="images/cafenova.jpg"
+                                 alt="CAFENOVA website preview"
+                                 onerror="this.style.display='none'; this.parentElement.classList.add('image-placeholder');">
+
+                            <span class="placeholder-text">CAFENOVA</span>
+                        </div>
+
+                        <div class="project-content">
+                            <span class="project-category">03 / CAFE WEBSITE</span>
+
+                            <h3>CAFENOVA</h3>
+
+                            <p>
+                                A modern cafe website concept featuring
+                                food and drink collections, promotional
+                                sections and an attractive digital
+                                presentation of the cafe.
+                            </p>
+
+                            <div class="project-technologies">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Bootstrap</span>
+                                <span>Django</span>
+                            </div>
+
+                            <a href="#" class="project-link">
+                                Project Details
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- EDUCATION SECTION -->
+        <section class="section education-section" id="education">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-number"> EDUCATION</span>
+                    <h2>My learning <span>journey.</span></h2>
+                </div>
+
+                <div class="education-list">
+
+                    <article class="education-item reveal">
+                        <div class="education-year">2022 – 2026</div>
+
+                        <div class="education-details">
+                            <h3>BE / Electronics And Communication Engineering</h3>
+                            <h4>Rohini College of Engineering and Technology /  Anna University</h4>
+                            <p>
+                                CGPA:8.1%
+                            </p>
+                        </div>
+                    </article>
+
+
+                    <article class="education-item reveal">
+                        <div class="education-year">2021 – 2022</div>
+
+                        <div class="education-details">
+                            <h3>Higher Secondary Education</h3>
+                            <h4>Sacred Heart Matriculation Higher Secondary School</h4>
+                            <p>
+                                Percentage: 85%
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+
+                <div class="contact-box reveal">
+
+                    <div class="contact-heading">
+                        <span class="section-number"> CONTACT</span>
+
+                        <h2>
+                            Let's work on<br>
+                            something <span>meaningful.</span>
+                        </h2>
+
+                        <p>
+                            Interested in connecting or discussing an
+                            opportunity? Feel free to reach out.
+                        </p>
+
+                        <a href="mailto:yourmail@example.com"
+                           class="button button-primary">
+                            Send Me an Email
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+
+                    <div class="contact-information">
+
+                        <div class="contact-item">
+                            <span><i class="fa-regular fa-envelope"></i></span>
+                            <div>
+                                <small>EMAIL</small>
+                                <a href="mailto:yourmail@example.com">
+                                    thanusa2005s@gmail.com
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <span><i class="fa-brands fa-linkedin-in"></i></span>
+                            <div>
+                                <small>LINKEDIN</small>
+                                <a href="https://linkedin.com/"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    My LinkedIn Profile
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <span><i class="fa-brands fa-github"></i></span>
+                            <div>
+                                <small>GITHUB</small>
+                                <a href="https://github.com/Thanusa-S"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    My GitHub Profile
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+
+            <a href="#home" class="brand">
+                Thanusha S<span>.</span>
+            </a>
+
+            <p>Designed and developed by Thanusha S</p>
+
+            <a href="#home" class="back-to-top">
+                BACK TO TOP <i class="fa-solid fa-arrow-up"></i>
+            </a>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <span>© <span id="currentYear"></span> Your Name. All rights reserved.</span>
+            <span>PERSONAL PORTFOLIO</span>
+        </div>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
